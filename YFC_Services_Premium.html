@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YFC Services</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Montserrat',sans-serif;
+}
+
+body{
+background:#fff;
+overflow-x:hidden;
+}
+
+.hero1{
+height:130vh;
+background:
+linear-gradient(rgba(10,20,15,.55),
+rgba(10,20,15,.55)),
+url('background.png');
+background-size:cover;
+background-position:top;
+position:relative;
+}
+
+.hero-content h1{
+font-size:42px;
+}
+
+nav{
+position:absolute;
+background-color: #0f3d2e;
+top:0;
+width:100%;
+padding:px 8%;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:10;
+}
+
+.logo{
+height:80px;
+}
+
+.nav-links{
+display:flex;
+gap:40px;
+justify-content: space-between;
+align-items: center;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+font-weight:500;
+font-size:15px;
+}
+
+@keyframes rotateRing{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:1100px){
+
+    .about{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .section-title::after{
+        margin:15px auto 0;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .section-title{
+        font-size:38px;
+    }
+
+    .section-text{
+        font-size:16px;
+    }
+
+    .about-image-wrapper{
+        width:320px;
+        height:320px;
+    }
+
+    .about-image-wrapper::before{
+        width:350px;
+        height:350px;
+    }
+
+}
+body{color:#333;background:#fff;overflow-x:hidden}
+.hero{position:relative;height:100vh;overflow:hidden}
+.slide{position:absolute;inset:0;opacity:0;transition:1s}
+.slide.active{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover}
+.overlay{position:absolute;inset:0;background:rgba(15,61,46,.65);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;padding:20px}
+.overlay span{color:#d6a24a;letter-spacing:3px;font-weight:bold}
+.overlay h1{font-size:64px;max-width:1000px;margin:20px 0}
+.overlay p{max-width:800px;line-height:1.8}
+
+.section{padding:100px 8%}
+.title{text-align:center;color:#0f3d2e;font-size:48px;margin-bottom:20px}
+.subtitle{text-align:center;max-width:900px;margin:auto;color:#666;line-height:1.8}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;margin-top:40px}
+.card{background:#fff;padding:30px;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.card h3{color:#0f3d2e;margin-bottom:10px}
+
+.service-detail{display:flex;align-items:center;gap:60px;padding:100px 8%}
+.service-detail.reverse{flex-direction:row-reverse}
+.service-detail img{width:100%;border-radius:20px;box-shadow:0 15px 40px rgba(0,0,0,.15)}
+.service-image,.service-content{flex:1}
+.label{color:#d6a24a;font-weight:bold;letter-spacing:2px}
+.service-content h2{color:#0f3d2e;font-size:48px;margin:15px 0}
+.service-content p, .service-content li{line-height:1.8;color:#666}
+
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;margin-top:40px}
+.step{background:#0f3d2e;color:#fff;padding:25px;border-radius:15px;text-align:center}
+
+.cta{background:#0f3d2e;color:#fff;text-align:center;padding:90px 20px}
+.cta a{display:inline-block;margin-top:20px;padding:14px 30px;background:#d6a24a;color:#fff;text-decoration:none;border-radius:30px}
+
+@media(max-width:768px){
+.overlay h1{font-size:38px}
+.title,.service-content h2{font-size:32px}
+.service-detail,.service-detail.reverse{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<section class="hero1">
+
+<nav>
+
+<img src="/white logo.png" class="logo">
+
+<div class="nav-links">
+<a href="/index.html">Home</a>
+<a href="/About_Us.html">About Us</a>
+<a href="/Product.html">Products</a>
+<a href="YFC_Premium_Supply_Page.html">Supply</a>
+<a href="/YFC_Exports_Page.html">Exports</a>
+<a href="/YFC_Food_Safety_Enhanced.html">Food Safety and Standards</a>
+<a href="/YFC_Services_Premium.html">Services</a>
+<a href="/YFC_Contact_Page.html">Contact</a>
+</div>
+
+</nav>    
+
+<section class="hero">
+<div class="slide active"><img src="/hero img (1)..png" alt=""></div>
+<div class="slide"><img src="/services img (100).png" alt=""></div>
+<div class="slide"><img src="/services img (6).png" alt=""></div>
+
+<div class="overlay">
+<span>OUR SERVICES</span>
+<h1>Complete Agricultural Supply Chain Solutions</h1>
+<p>Replace hero images with your own farm, warehouse, logistics or export photos.</p>
+</div>
+</section>
+
+<section class="section">
+<h2 class="title">Our Service Portfolio</h2>
+<p class="subtitle">End-to-end sourcing, procurement, distribution and export support.</p>
+<div class="grid">
+<div class="card"><h3>Farm Procurement</h3><p>Direct sourcing from growers.</p></div>
+<div class="card"><h3>Wholesale Supply</h3><p>Bulk supply for markets.</p></div>
+<div class="card"><h3>Institutional Supply</h3><p>Hotels, retailers and processors.</p></div>
+<div class="card"><h3>Export Services</h3><p>Global shipping support.</p></div>
+</div>
+</section>
+
+<section class="service-detail">
+<div class="service-image"><img src="/services img (1).png"></div>
+<div class="service-content">
+<div class="label">PROCUREMENT</div>
+<h2>Farm Direct Sourcing</h2>
+<p>Our direct sourcing model eliminates unnecessary intermediaries, allowing us to maintain better quality control, competitive pricing, and a more efficient supply chain. Every supplier is carefully evaluated based on farming practices, product quality, reliability, and compliance with industry standards. This approach helps us ensure that only the best produce enters our distribution network.</p>
+<br><br>
+<p>
+We also specialize in bulk procurement solutions designed to meet the requirements of wholesalers, retailers, supermarkets, food processors, exporters, and institutional buyers. Our procurement capabilities enable us to manage large-volume orders while maintaining consistent quality and timely supply.
+<br><br>
+</p>
+
+<p>
+Quality monitoring remains an essential part of our procurement process. From farm inspections and harvesting practices to grading and selection, our team continuously monitors product quality to ensure freshness, safety, and compliance with customer specifications. Through responsible sourcing, strong farmer partnerships, and rigorous quality standards, YFC delivers dependable procurement solutions that create value for both producers and buyers.
+<br><br>
+</p>
+
+<ul><li>Verified Farmers</li><li>Bulk Procurement</li><li>Quality Monitoring</li></ul>
+</div>
+</section>
+
+<section class="service-detail reverse">
+<div class="service-image"><img src="/services img (2).png"></div>
+<div class="service-content">
+<div class="label">WHOLESALE</div>
+<h2>Market Distribution</h2>
+<p>Our wholesale operations are built on strong relationships with farmers, procurement partners, transport providers, and market distributors, allowing us to efficiently move produce from farms to major markets. We understand the importance of timely deliveries, competitive pricing, and consistent product quality, which is why we focus on maintaining high standards at every stage of the distribution process.
+    <br><br>
+
+Whether supplying local markets, regional distributors, fruit traders, or large wholesale buyers, we have the capability to manage bulk orders while ensuring freshness and product integrity. Our streamlined logistics network enables us to respond quickly to market demands and maintain a steady flow of produce across multiple locations.
+ <br><br>
+Through careful quality control, efficient inventory management, and dependable transportation, we help our partners reduce supply chain challenges and maintain business continuity. At YFC, our goal is to be a trusted wholesale partner that delivers reliable market distribution solutions, exceptional service, and long-term value for traders and distributors across India and beyond.
+<br><br>
+Our commitment to reliability, transparency, and long-term partnerships has helped us build strong relationships throughout the agricultural supply chain. By combining dependable procurement, efficient logistics, competitive pricing, and customer-focused service, we help our partners strengthen their businesses and meet growing market demands. 
+</p>
+</div>
+</section>
+
+<section class="service-detail">
+<div class="service-image"><img src="/services img (3).png"></div>
+<div class="service-content">
+<div class="label">INSTITUTIONAL SUPPLY</div>
+<h2>Supplying Businesses At Scale</h2>
+<p>Our institutional supply network is built on strong procurement capabilities, trusted farmer partnerships, efficient logistics, and rigorous quality control processes. By sourcing directly from verified growers and maintaining close relationships with supply chain partners, we ensure that our customers receive fresh produce that meets their quality, safety, and volume requirements throughout the year.
+<br><br>
+We understand that institutional buyers require more than just product availability. Consistency, timely delivery, inventory planning, and product quality are essential to maintaining smooth business operations. Our team works closely with each customer to understand their specific requirements and develop customized supply solutions that support their operational needs and purchasing schedules.
+<br><br>
+From procurement and grading to packaging, storage, transportation, and delivery, every stage of our supply process is carefully managed to maintain freshness and product integrity. Our scalable operations allow us to handle both recurring contracts and large-volume orders efficiently while maintaining high service standards.
+<br><br>
+</p>
+</div>
+</section>
+
+<section class="service-detail reverse">
+<div class="service-image"><img src="/services img (4).png"></div>
+<div class="service-content">
+<div class="label">EXPORT</div>
+<h2>Global Market Access</h2>
+<p>Our export operations begin with careful sourcing and quality selection from trusted farmers and suppliers. Every shipment undergoes strict grading, sorting, packaging, and quality control procedures to ensure that products meet international standards and customer specifications. We focus on maintaining freshness and product integrity throughout the export process, from farm to final destination.
+<br><br>
+In addition to product sourcing, we provide complete export support services, including documentation preparation, packaging solutions, regulatory compliance, logistics coordination, and shipping management. Our team assists with essential export requirements such as Commercial Invoices, Packing Lists, Certificates of Origin, Phytosanitary Certificates, Shipping Documents, customs procedures, and other compliance-related paperwork required for international trade.
+<br><br>
+We work closely with logistics providers, freight forwarders, customs authorities, inspection agencies, and overseas partners to ensure smooth and efficient movement of goods across borders. Our experience in export operations helps minimize delays, reduce documentation errors, and streamline international shipments.
+<br><br>
+</p>
+</div>
+</section>
+
+<section class="section">
+<h2 class="title">Logistics & Distribution</h2>
+<div class="grid">
+<div class="card"><h3>Transportation</h3></div>
+<div class="card"><h3>Warehousing</h3></div>
+<div class="card"><h3>Cold Storage</h3></div>
+<div class="card"><h3>Export Logistics</h3></div>
+</div>
+</section>
+
+<section class="section">
+<h2 class="title">Quality Assurance</h2>
+<div class="process">
+<div class="step">Farm Inspection</div>
+<div class="step">Sorting</div>
+<div class="step">Grading</div>
+<div class="step">Packing</div>
+<div class="step">Dispatch</div>
+</div>
+</section>
+
+<section class="section">
+<h2 class="title">Why Choose YFC</h2>
+<div class="grid">
+<div class="card"><h3>Strong Farmer Network</h3></div>
+<div class="card"><h3>Reliable Supply Chain</h3></div>
+<div class="card"><h3>Export Expertise</h3></div>
+<div class="card"><h3>Consistent Quality</h3></div>
+</div>
+</section>
+
+<section class="section">
+<h2 class="title">Industries We Serve</h2>
+<div class="grid">
+<div class="card"><h3>Retail Chains</h3></div>
+<div class="card"><h3>Wholesalers</h3></div>
+<div class="card"><h3>Hotels & Restaurants</h3></div>
+<div class="card"><h3>Food Processors</h3></div>
+</div>
+</section>
+
+<section class="section">
+<h2 class="title">Our Working Process</h2>
+<div class="process">
+<div class="step">1. Source</div>
+<div class="step">2. Inspect</div>
+<div class="step">3. Pack</div>
+<div class="step">4. Transport</div>
+<div class="step">5. Deliver</div>
+</div>
+</section>
+
+<section class="cta">
+<h2>Looking For A Reliable Supply Partner?</h2>
+<p>Connect with YFC for procurement, distribution and export solutions.</p>
+<a href="#">Get Quotation</a>
+</section>
+
+<script>
+const slides=document.querySelectorAll('.slide');
+let current=0;
+setInterval(()=>{
+slides[current].classList.remove('active');
+current=(current+1)%slides.length;
+slides[current].classList.add('active');
+},5000);
+</script>
+
+</body>
+</html>

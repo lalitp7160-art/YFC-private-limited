@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YFC Premium Supply Chain</title>
+<style>
+  
+.supply-section{
+    padding:120px 8%;
+    background:#ffffff;
+}
+
+.supply-header{
+    text-align:center;
+    margin-bottom:80px;
+}
+
+.supply-header span{
+    color:#d6a24a;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:3px;
+}
+
+.supply-header h2{
+    font-size:54px;
+    color:#0f3d2e;
+    margin:20px 0;
+}
+
+.supply-header p{
+    max-width:850px;
+    margin:auto;
+    color:#666;
+    line-height:1.9;
+}
+
+.supply-timeline{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.supply-step{
+    width:280px;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    position:relative;
+    transition:.4s;
+}
+
+.supply-step:hover{
+    transform:translateY(-10px);
+}
+
+.number{
+    position:absolute;
+    top:15px;
+    left:15px;
+    width:45px;
+    height:45px;
+    background:#d6a24a;
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:700;
+}
+
+.supply-step img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.supply-step h3{
+    color:#0f3d2e;
+    margin:20px 0 10px;
+}
+
+.supply-step p{
+    color:#666;
+    padding:0 20px 25px;
+    line-height:1.7;
+}
+
+.supply-arrow{
+    font-size:40px;
+    color:#d6a24a;
+    font-weight:bold;
+}
+
+@media(max-width:1100px){
+
+    .supply-arrow{
+        display:none;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .supply-header h2{
+        font-size:38px;
+    }
+
+    .supply-step{
+        width:100%;
+    }
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Montserrat',sans-serif;
+}
+
+body{
+background:#fff;
+overflow-x:hidden;
+}
+
+.hero1{
+height:130vh;
+background:
+linear-gradient(rgba(10,20,15,.55),
+rgba(10,20,15,.55)),
+url('background.png');
+background-size:cover;
+background-position:top;
+position:relative;
+}
+
+.hero-content h1{
+font-size:42px;
+}
+
+nav{
+position:absolute;
+background-color: #0f3d2e;
+top:0;
+width:100%;
+padding:px 8%;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:10;
+}
+
+.logo{
+height:80px;
+}
+
+.nav-links{
+display:flex;
+gap:40px;
+justify-content: space-between;
+align-items: center;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+font-weight:500;
+font-size:15px;
+}
+
+@keyframes rotateRing{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:1100px){
+
+    .about{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .section-title::after{
+        margin:15px auto 0;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .section-title{
+        font-size:38px;
+    }
+
+    .section-text{
+        font-size:16px;
+    }
+
+    .about-image-wrapper{
+        width:320px;
+        height:320px;
+    }
+
+    .about-image-wrapper::before{
+        width:350px;
+        height:350px;
+    }
+
+}
+body{color:#333;background:#fff}
+.hero{
+height:80vh;
+display:flex;align-items:center;justify-content:center;text-align:center;
+background:linear-gradient(rgba(15,61,46,.75),rgba(15,61,46,.75)),url('supply-banner.jpg');
+background-size:cover;background-position:center;color:#fff;padding:20px
+}
+.hero h1{font-size:64px;margin:15px 0}
+.hero span{color:#d6a24a;font-weight:bold;letter-spacing:3px}
+.hero p{max-width:850px;line-height:1.8}
+.section{padding:100px 8%}
+.section-title{text-align:center;color:#0f3d2e;font-size:48px;margin-bottom:20px}
+.section-text{text-align:center;max-width:900px;margin:auto;color:#666;line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;margin-top:50px}
+.card{background:#fff;padding:30px;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.card h3{color:#0f3d2e;margin-bottom:10px}
+.divider{height:60px;position:relative}
+.divider:before{content:'';position:absolute;top:50%;left:0;width:100%;height:2px;background:linear-gradient(to right,transparent,#d6a24a,transparent)}
+.divider:after{content:'🍎';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fff;padding:0 12px}
+.stats{background:#0f3d2e;color:#fff}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.stat{text-align:center}
+.stat h2{font-size:58px;color:#d6a24a}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;margin-top:50px}
+.step{padding:30px;border-radius:18px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.08);position:relative}
+.num{position:absolute;right:15px;top:-15px;background:#d6a24a;color:#fff;width:45px;height:45px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold}
+.cta{background:#0f3d2e;color:#fff;text-align:center;padding:80px 20px}
+.cta a{display:inline-block;margin-top:20px;padding:14px 30px;background:#d6a24a;color:#fff;text-decoration:none;border-radius:30px}
+@media(max-width:768px){.hero h1{font-size:38px}.section-title{font-size:34px}}
+</style>
+</head>
+<body>
+
+<section class="hero1">
+
+<nav>
+
+<img src="/white logo.png" class="logo">
+
+<div class="nav-links">
+<a href="/index.html">Home</a>
+<a href="/About_Us.html">About Us</a>
+<a href="/Product.html">Products</a>
+<a href="YFC_Premium_Supply_Page.html">Supply</a>
+<a href="/YFC_Exports_Page.html">Exports</a>
+<a href="#">Food Safety and Standards</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</div>
+
+</nav>
+
+<section class="hero">
+<div>
+<span>OUR SUPPLY CHAIN</span>
+<h1>Delivering Freshness Through Every Step</h1>
+<p>From farm procurement to final delivery, YFC maintains quality, speed and reliability across every stage of the supply chain.</p>
+</div>
+</section>
+<section class="supply-section">
+
+    <div class="supply-header">
+
+        <span>OUR SUPPLY NETWORK</span>
+
+        <h2>From Farm To Market</h2>
+
+        <p>
+            Our integrated supply chain ensures that fresh produce moves
+            efficiently from trusted farms to wholesalers, retailers,
+            institutions, and export buyers while maintaining quality,
+            freshness, and reliability at every stage.
+        </p>
+
+    </div>
+
+    <div class="supply-timeline">
+
+        <div class="supply-step">
+
+            <div class="number">01</div>
+
+            <img src="/Supply img/Supply1.png" alt="Farm">
+
+            <h3>Farm Sourcing</h3>
+
+            <p>
+                Direct procurement from trusted farmers and growing regions.
+            </p>
+
+        </div>
+
+        <div class="supply-arrow">→</div>
+
+        <div class="supply-step">
+
+            <div class="number">02</div>
+
+            <img src="/Supply img/Supply2.png" alt="Sorting">
+
+            <h3>Quality Inspection</h3>
+
+            <p>
+                Fresh produce undergoes strict grading and quality checks.
+            </p>
+
+        </div>
+
+        <div class="supply-arrow">→</div>
+
+        <div class="supply-step">
+
+            <div class="number">03</div>
+
+            <img src="/Supply img/Supply3.png" alt="Packing">
+
+            <h3>Packing & Storage</h3>
+
+            <p>
+                Products are packed carefully and stored under controlled conditions.
+            </p>
+
+        </div>
+
+        <div class="supply-arrow">→</div>
+
+        <div class="supply-step">
+
+            <div class="number">04</div>
+
+            <img src="/Supply img/Supply4.png" alt="Logistics">
+
+            <h3>Distribution</h3>
+
+            <p>
+                Fast and efficient delivery through our logistics network.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="section">
+<h2 class="section-title">How Our Supply Chain Works</h2>
+<div class="timeline">
+<div class="step"><div class="num">01</div><h3>Farm Procurement</h3><p>Direct sourcing from trusted farmers and growing regions.</p></div>
+<div class="step"><div class="num">02</div><h3>Quality Inspection</h3><p>Strict grading and inspection before dispatch.</p></div>
+<div class="step"><div class="num">03</div><h3>Packing</h3><p>Safe and market-ready packaging processes.</p></div>
+<div class="step"><div class="num">04</div><h3>Cold Storage</h3><p>Maintaining freshness and shelf life.</p></div>
+<div class="step"><div class="num">05</div><h3>Transportation</h3><p>Fast logistics and route planning.</p></div>
+<div class="step"><div class="num">06</div><h3>Delivery</h3><p>Reliable fulfillment for buyers and distributors.</p></div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section class="section">
+<h2 class="section-title">Supply Network Infrastructure</h2>
+<div class="grid">
+<div class="card"><h3>Farmer Network</h3><p>Strong relationships with growers across multiple regions.</p></div>
+<div class="card"><h3>Collection Centers</h3><p>Efficient aggregation and sorting operations.</p></div>
+<div class="card"><h3>Warehousing</h3><p>Secure storage and inventory handling.</p></div>
+<div class="card"><h3>Distribution</h3><p>PAN India movement of fresh produce.</p></div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section class="section">
+<h2 class="section-title">Export Supply Chain</h2>
+<div class="grid">
+<div class="card"><h3>Export Packaging</h3><p>Packaging aligned with export requirements.</p></div>
+<div class="card"><h3>Documentation</h3><p>Compliance and shipment documentation support.</p></div>
+<div class="card"><h3>Container Loading</h3><p>Safe loading and handling procedures.</p></div>
+<div class="card"><h3>Global Shipping</h3><p>Reliable international logistics coordination.</p></div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section class="section stats">
+<h2 class="section-title" style="color:white">Supply Chain Statistics</h2>
+<div class="stats-grid">
+<div class="stat"><h2 class="counter" data-target="500">0</h2><p>Partner Farmers</p></div>
+<div class="stat"><h2 class="counter" data-target="100">0</h2><p>Business Clients</p></div>
+<div class="stat"><h2 class="counter" data-target="15000">0</h2><p>MT Delivered</p></div>
+<div class="stat"><h2 class="counter" data-target="24">0</h2><p>Support Hours</p></div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section class="section">
+<h2 class="section-title">Why Businesses Choose YFC</h2>
+<div class="grid">
+<div class="card"><h3>Farm Direct Sourcing</h3><p>Better consistency and transparency.</p></div>
+<div class="card"><h3>Quality Assurance</h3><p>Multiple quality checkpoints.</p></div>
+<div class="card"><h3>Reliable Logistics</h3><p>Timely deliveries and tracking.</p></div>
+<div class="card"><h3>Bulk Supply Capability</h3><p>Scalable operations for large orders.</p></div>
+</div>
+</section>
+
+<section class="cta">
+<h2>Need a Reliable Supply Partner?</h2>
+<p>Connect with YFC for wholesale procurement and distribution solutions.</p>
+<a href="#">Get Quotation</a>
+</section>
+
+<script>
+document.querySelectorAll('.counter').forEach(counter=>{
+ const target=+counter.dataset.target;
+ let count=0;
+ function update(){
+   count += Math.max(1,target/100);
+   if(count<target){
+     counter.textContent=Math.floor(count);
+     requestAnimationFrame(update);
+   }else{
+     counter.textContent=target + '+';
+   }
+ }
+ update();
+});
+</script>
+
+</body>
+</html>
